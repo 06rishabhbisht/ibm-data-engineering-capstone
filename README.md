@@ -33,5 +33,5 @@ There are 13 courses throughout the specialization and a capstone project at the
 
 ## Certificate
 - IBM Data Warehouse Engineer Proffesional
-![certificate](certificate/ibm_data_engineering.png)
+![certificate/ibm_data_engineering.png](https://github.com/06rishabhbisht/ibm-data-engineering-capstone/blob/main/Certificate/ibm_data_engineering.png)
 
