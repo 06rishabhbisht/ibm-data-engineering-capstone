@@ -32,6 +32,6 @@ There are 13 courses throughout the specialization and a capstone project at the
 - Data Pipelines - Apache Airflow
 
 ## Certificate
-- IBM Data Warehouse Engineer Professional
+- IBM Data Engineer Professional
 ![certificate/ibm_data_engineering.png](https://github.com/06rishabhbisht/ibm-data-engineering-capstone/blob/main/Certificate/ibm_data_engineering.png)
 
